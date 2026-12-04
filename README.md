@@ -115,6 +115,14 @@ const johnChristian = {
   </p>
 
   <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bunsai090/bunsai090/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bunsai090/bunsai090/output/github-contribution-grid-snake.svg" />
+      <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/bunsai090/bunsai090/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    </picture>
+  </p>
+
+  <p>
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=bunsai090&bg_color=0d1117&color=38bdf8&line=06b6d4&point=ffffff&area=true&area_color=06b6d4&border_color=30363d&custom_title=Contribution%20Activity" width="100%" alt="Contribution Activity Graph" />
   </p>
 </div>

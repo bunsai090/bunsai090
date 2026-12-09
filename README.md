@@ -37,7 +37,7 @@ const johnChristian = {
   alias: "bunsai",
   age: 20,
   role: "Front-End Developer & Aspiring Full-Stack Developer",
-  education: "3rd-Year BS Information Technology",
+  education: "4th-Year BS Information Technology",
   location: "Zamboanga City, Mindanao, Philippines",
   philosophy: "Simple UI + Clean Code",
   motto: "code and code then run",
